@@ -1,1 +1,0 @@
-![](https://wireframe.cc/2ITEr2)
