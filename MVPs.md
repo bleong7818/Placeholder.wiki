@@ -1,6 +1,6 @@
 # List of MVPs
 
-* The first MVP would be creating a board for the player to move around in and for the game to be played in. 
-* The second MVP would be the player being able to move around a model on the board and  stars that move across the screen. 
-* The third MVP would be adding the ability for the player to hit those and for those stars to disappear. 
-* The Final MVP would be adding game functionality, such as level clearing, game over messages, and winning messages and conditions.
+* Fetching data from a reliable api and displaying it. The size of the picture will correspond to the data.
+* Ordering the data by either popularity of the game or by their critical scores, which can be toggled by a button. 
+* Allowing the user to pick which year of data they want to see, possibly using a slider. 
+* Creating a graph to compare the data between the games based on properties of the games (unsure of this one)
